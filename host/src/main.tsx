@@ -1,0 +1,1 @@
+import("./bootstrap"); // async boundary — required for MF singleton resolution
