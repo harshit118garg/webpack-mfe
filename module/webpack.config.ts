@@ -1,8 +1,6 @@
 import path from "path";
 import HtmlWebpackPlugin from "html-webpack-plugin";
-import { container } from "webpack";
-
-const { ModuleFederationPlugin } = container;
+import { ModuleFederationPlugin } from "@module-federation/enhanced/webpack";
 
 export default {
   mode: "development" as const,
@@ -58,18 +56,18 @@ export default {
       shared: {
         react: {
           singleton: true,
-          requiredVersion: "^18.0.0",
-          eager: false,
+          requiredVersion: "^19.0.0",
+          eager: true,
         },
         "react-dom": {
           singleton: true,
-          requiredVersion: "^18.0.0",
-          eager: false,
+          requiredVersion: "^19.0.0",
+          eager: true,
         },
         "react-router-dom": {
           singleton: true,
-          requiredVersion: "^6.0.0",
-          eager: false,
+          requiredVersion: "^7.0.0",
+          eager: true,
         },
       },
     }),

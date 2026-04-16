@@ -1,5 +1,7 @@
-declare module "moduleApp/TodoApp" {
-  import React from "react";
-  const TodoApp: React.FC;
-  export default TodoApp;
+declare global {
+  interface Window {
+    __webpack_init_sharing__?: (scope: string) => Promise<void>;
+    __webpack_share_scopes__?: { default: any };
+    [key: string]: any;
+  }
 }
